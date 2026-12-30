@@ -1,5 +1,10 @@
 # Agent Native Rag Engine Spec Skill for ChatGPT/Codex
 
+![MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+
+![Animated demo](demo.gif)
+
+
 An agent native RAG engine spec skill for ChatGPT/Codex that specifies an agent-native RAG engine: ingestion, indexing, retrieval tools, and grounded answers.
 
 This agent native RAG engine spec is for creators and builders who use ChatGPT/Codex and need a repeatable workflow instead of a one-off prompt. It solves this problem: You need a repeatable agent native RAG engine spec workflow instead of improvising each time.
